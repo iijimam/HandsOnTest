@@ -1,0 +1,9 @@
+docling
+docling-core[chunking-openai]
+transformers
+tiktoken
+openai
+pandas
+pillow
+sqlalchemy-iris
+pypdf
